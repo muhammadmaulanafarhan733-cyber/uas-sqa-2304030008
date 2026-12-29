@@ -102,3 +102,12 @@ footer {
   color: #64748b;
   margin-top: 25px;
 }
+
+.clear-btn {
+  margin-top: 10px;
+  background-color: #64748b;
+}
+
+.clear-btn:hover {
+  background-color: #475569;
+}

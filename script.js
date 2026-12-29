@@ -36,3 +36,10 @@ function hitung() {
 
   tampilHasil.textContent = hasil;
 }
+
+function clearForm() {
+  document.getElementById("angka1").value = "";
+  document.getElementById("angka2").value = "";
+  document.getElementById("operator").value = "+";
+  document.getElementById("hasil").textContent = "0";
+}
