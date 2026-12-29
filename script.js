@@ -27,6 +27,11 @@ function hitung() {
       break;
 
     case "/":
+      if (angka2 === 0) {
+        tampilHasil.textContent = "Pembagian dengan nol tidak diperbolehkan";
+        return;
+      }
+
       hasil = angka1 / angka2;
       break;
 

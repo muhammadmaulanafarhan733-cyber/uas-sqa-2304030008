@@ -6,7 +6,7 @@
 - NIM: 2304030008
 - Kelas: 7C
 - Mata Kuliah: Penjaminan Kualitas Perangkat Lunak
-- Versi: 1.0.0
+- Versi: 1.1.0
 
 ## Deskripsi
 
@@ -22,6 +22,8 @@ dalam tugas UAS Penjaminan Kualitas Perangkat Lunak.
 - Pembagian
 - Validasi input angka
 - Menampilkan hasil perhitungan
+- Tombol Clear untuk mengatur ulang kalkulator.
+- Validasi pembagian dengan nol.
 
 ## Teknologi
 
