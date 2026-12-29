@@ -29,3 +29,12 @@ Pembagian dengan nol menghasilkan Infinity karena belum
 terdapat validasi khusus terhadap nilai pembagi nol.
 
 Perbaikan direncanakan pada versi berikutnya.
+
+## Pengujian Fitur Clear
+
+Tanggal pengujian: 29 Desember 2026
+Branch: feature/clear-button
+
+| ID    | Skenario                                        | Expected Result                                                          | Actual Result                                                            | Status |
+| ----- | ----------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------ |
+| TC-07 | Menekan tombol Clear setelah perhitungan 10 x 5 | Kedua input kosong, operator kembali ke penjumlahan, dan hasil menjadi 0 | Kedua input kosong, operator kembali ke penjumlahan, dan hasil menjadi 0 | PASS   |
